@@ -7,4 +7,10 @@ import { Component } from '@angular/core';
   templateUrl: './products.html',
   standalone: true,
 })
-export class Products {}
+export class Products {
+  products = [
+    { name: 'Computer', price: 2300, selected: true },
+    { name: 'Printer', price: 1200, selected: false },
+    { name: 'Smart Phone', price: 11000, selected: true }
+  ];
+}
