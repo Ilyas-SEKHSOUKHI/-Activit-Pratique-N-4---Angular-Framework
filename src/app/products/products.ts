@@ -19,6 +19,9 @@ export class Products implements OnInit {
     ];
   }
   handleDelete(product: any) {
-    this.products = this.products.filter((p:any)=> p.id != product.id);
+    let v = confirm("etes vous sur de vouloire supprimer ?");
+    if(v==true){
+      this.products = this.products.filter((p: any) => p.id != product.id);
+    }
   }
 }
