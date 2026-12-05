@@ -18,4 +18,7 @@ export class Products implements OnInit {
       { id: 3, name: 'Smart Phone', price: 11000, selected: true },
     ];
   }
+  handleDelete(product: any) {
+    this.products = this.products.filter((p:any)=> p.id != product.id);
+  }
 }
